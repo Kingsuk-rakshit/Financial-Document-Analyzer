@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+crewai==0.130.0
+crewai-tools==0.47.1
+python-dotenv
+sqlalchemy
+celery
+redis
+python-multipart
